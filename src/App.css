@@ -4,73 +4,15 @@
   padding: 0;
   box-sizing: border-box;
 }
-
 body {
+  background-color: #e9f2ff;
   font-family: Arial, sans-serif;
-  background: #eef2f7;
 }
-
-.container {
+.app-wrapper {
   min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
+  padding: 20px;
 }
 
-.form-box {
-  width: 380px;
-  background: white;
-  padding: 30px;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-}
-
-h2 {
-  text-align: center;
-  color: #1e3a8a;
-  margin-bottom: 10px;
-}
-
-.form-box p {
-  text-align: center;
-  color: #777;
-  margin-bottom: 25px;
-}
-
-label {
-  display: block;
-  margin-bottom: 8px;
-  font-weight: bold;
-  color: #333;
-}
-
-input,
-select {
-  width: 100%;
-  padding: 11px;
-  margin-bottom: 18px;
-  border: 1px solid #ccc;
-  border-radius: 6px;
-  font-size: 14px;
-}
-
-input:focus,
-select:focus {
-  outline: none;
-  border-color: #2563eb;
-}
-
-button {
-  width: 100%;
-  padding: 12px;
-  background: #2563eb;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  font-size: 16px;
-  cursor: pointer;
-}
-
-button:hover {
-  background: #1e40af;
-}
